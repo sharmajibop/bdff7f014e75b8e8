@@ -1,0 +1,8 @@
+Video URL:
+https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/bdff7f014e75b8e8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/bdff7f014e75b8e8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/SXcb4WmR/Toonworld4all-Pokemon-S14-E30-A-UFO-for-Elgyem-720p-HD-JIO-WEB-DL-Multi-Audio-thumbnail.jpg
